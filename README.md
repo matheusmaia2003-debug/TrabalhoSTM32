@@ -93,7 +93,7 @@ O teste termina automaticamente após 60 s.
 2. `File > Import > Existing Projects into Workspace` e escolha esta pasta.
 3. Compile e grave com um ST-Link.
 
-## Limitações conhecidas
+## Limitações
 - Projeto didático: sensores simulados por potenciômetros, não há injetor real.
 - Consumo e eficiência volumétrica são modelos simplificados.
 - O botão de emergência só é tratado durante o teste ativo.
