@@ -7,8 +7,6 @@ RPM e temperatura são simulados por potenciômetros; o sistema controla um PWM 
 
 ▶ [Vídeo de funcionamento](https://www.youtube.com/watch?v=kOD_e2fgREU)
 
-![Bancada montada](docs/bancada.jpg)
-
 ## Funcionalidades
 - Máquina de 7 estados: IDLE, MENU, CONFIGURAÇÃO, ESTABILIZAÇÃO, TESTE ATIVO, ALARME e RESULTADO
 - Controle proporcional de RPM com saída PWM (TIM1, 1 kHz)
